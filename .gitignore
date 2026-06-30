@@ -1,0 +1,6 @@
+"__pycache__/" 
+"*.pyc" 
+"uploads/" 
+"toolbox.db" 
+"*.pt" 
+".env" 
